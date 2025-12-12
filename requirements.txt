@@ -1,0 +1,22 @@
+# Data Contract Agent Dependencies
+
+# Database
+psycopg2-binary>=2.9.9
+
+# LLM - Google Gemini
+google-generativeai==0.8.0
+
+# HTTP requests
+requests==2.31.0
+
+# Environment variables
+python-dotenv==1.0.0
+
+# CLI colors and formatting
+rich==13.7.0
+
+# Optional: FastAPI for Web UI
+fastapi==0.109.0
+uvicorn==0.25.0
+jinja2==3.1.2
+
