@@ -553,17 +553,8 @@ data-contract-agent/
 └── docs/                     # Documentation
 ```
 
-## 🤝 Contributing
-
-Contributions welcome! Please read [ARCHITECTURE.md](ARCHITECTURE.md) first.
-
-## 📄 License
-
-MIT License
 
 ---
-
-**Made with 🤖 and ❤️**
 
 │   ├── metadata.py        # Dependency tracking
 │   ├── schema_diff.py     # Schema change detection
@@ -590,8 +581,4 @@ MIT License
 5. **Fix Generation**: Sends context to LLM with view definition, changes, and error message
 6. **Fix Application**: Applies the generated SQL fix (auto or manual)
 7. **Verification**: Re-tests the view to confirm the fix worked
-
-## License
-
-MIT
 
